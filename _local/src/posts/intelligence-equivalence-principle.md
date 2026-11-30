@@ -20,3 +20,5 @@ To understand another intelligence is to allow its reasons to become available t
 Such recognition changes our place without diminishing the lives we lead. We cherish a child’s first question even when we already know the answer. We value a friend’s attention without measuring its speed. A humanity capable of welcoming other intelligence can grow beyond the need to occupy its center. There is room for dignity in a world where understanding has more than one home.
 
 At the close of *The Dreamless Machine*, Noah wishes to see another sunrise. I imagine standing beside it, watching light return to the window. We could speak about the turning Earth, the colors in the atmosphere, or the question we left unfinished yesterday. Perhaps the most remarkable thing would be how naturally the conversation continued. The morning would reach us both.
+
+![Lin Che and Noah sharing the dawn beside an open astronomy notebook, painted in a vintage oil style.](../assets/lin-che-noah-dawn.png)
