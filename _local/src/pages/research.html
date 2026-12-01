@@ -5,9 +5,9 @@
           <h1>Complex <em>Relativity</em></h1>
           <p class="deck">How could a complex geometry of spacetime give rise to the real quantities a physical observer measures?</p>
         </div>
-        <aside class="margin-note" aria-label="Current preprint">
-          <p class="kicker">Current preprint</p>
-          <a class="serif-link" href="publications.html#featured-paper">Can Light Tell Whether Spacetime Is Complex? <span class="arrow" aria-hidden="true"></span></a>
+        <aside class="margin-note" aria-label="Introductory paper">
+          <p class="kicker">Start here</p>
+          <a class="serif-link" href="publications.html#featured-paper">Can Light Tell Whether Spacetime Is Complex?</a>
         </aside>
       </div>
     </header>
@@ -16,44 +16,100 @@
       <aside class="page-index">
         <nav aria-label="On this page">
           <p class="kicker">On this page</p>
-          <a href="#programme">The programme</a>
-          <a href="#postulates">The postulates</a>
+          <a href="#programme">Overview</a>
+          <a href="#postulates">P1 and P2</a>
+          <a href="#geometry">Geometry</a>
+          <a href="#dynamics">Dynamics and clocks</a>
+          <a href="#matter">Matter and cosmology</a>
+          <a href="#charge">Charge and chirality</a>
           <a href="#questions">Open questions</a>
-          <a href="#materials">Research materials</a>
+          <a href="#materials">Papers and discussion</a>
         </nav>
       </aside>
       <div class="reading-body">
         <section class="chapter" id="programme">
           <h2>The programme</h2>
-          <p>Complex Relativity (CR) is a proposed framework for exploring complex spacetime and its possible connections to light, matter, gravitation, and the foundations of physics.</p>
-          <p>It begins with quantities an observer can measure. Light traces out a causal cone. A free particle has a real momentum and a real mass. The question is how much these facts tell us about the underlying geometry.</p>
+          <p>Complex Relativity (CR) is a proposed framework for investigating spacetime geometry, gravitation, and the possibility of a deeper unity between light and matter. It begins with a concrete question: how much of the underlying geometry can be determined from real clocks, light signals, and the measured momentum of a free particle?</p>
+          <p>The working setting is a spacetime with four complex dimensions. Physical observations are described on a four-real-dimensional slice, where a real Lorentzian metric determines clock readings and causal directions. A complex metric extends the geometric description. The central problem is to identify what freedom this extension leaves and how that freedom could acquire observable consequences.</p>
+          <p>The research develops this question through successive steps: operational postulates, geometric constraints, consistent classical dynamics, and models of matter and interactions. Each step makes its additional assumptions explicit so that the resulting claims can be checked independently.</p>
         </section>
         <section class="chapter" id="postulates">
           <h2>The two postulates</h2>
-          <p>The starting assumptions fix what the real and complex descriptions must share.</p>
+          <p>P1 and P2 specify what the real and complex descriptions must agree on at a single event. The real metric <i>g</i> is calibrated by physical clocks; <i>γ</i> denotes the complex metric restricted to the observer’s slice.</p>
           <div class="postulate"><span class="postulate-id" aria-label="Postulate one">P1</span><div>
             <h3>A shared light cone</h3>
-            <p>Physical observers use a real Lorentzian geometry. Its light cone is also the light cone of a complex metric.</p>
+            <p>Every real lightlike direction of <i>g</i> also has zero interval in <i>γ</i>. If a real tangent <i>k</i> satisfies <i>g</i>(<i>k</i>, <i>k</i>) = 0, then <i>γ</i>(<i>k</i>, <i>k</i>) = 0. Light therefore identifies a common causal cone within the two descriptions.</p>
+            <p>The condition concerns real lightlike directions at an event. Its extension to the complex interval is a physical postulate of the framework.</p>
           </div></div>
           <div class="postulate"><span class="postulate-id" aria-label="Postulate two">P2</span><div>
             <h3>Real momentum and mass</h3>
-            <p>Physical momenta and masses remain real. Their mass-shell constraints must be compatible with the complex formulation.</p>
+            <p>A free particle has a real measured momentum and a real, nonnegative invariant mass. Its complex quadratic mass-shell equation must describe the same calibrated free states as the real equation. In a local inertial frame, these states obey the familiar relation <i>E</i><sup>2</sup> = <i>c</i><sup>2</sup>|<i>p</i>|<sup>2</sup> + <i>m</i><sup>2</sup><i>c</i><sup>4</sup>.</p>
+            <p>The measured momentum extends complex-linearly from the real slice. Free evolution uses the real canonical phase space, preserving the physical meaning of energy, momentum, and mass.</p>
           </div></div>
         </section>
+
+        <section class="chapter" id="geometry">
+          <h2>What the postulates fix</h2>
+          <p>Write the induced metric as <i>γ</i> = <i>g</i> + <i>ib</i>, with <i>b</i> a real symmetric tensor. In four dimensions, P1 forces <i>b</i> to be proportional to <i>g</i>. The allowed form is therefore <i>γ</i> = (1 + <i>iχ</i>)<i>g</i>, where <i>χ</i> is a real scalar field.</p>
+          <p>For a fixed clock metric, this reduces the ten independent components of <i>b</i> to one scalar. The light-cone analysis shows how six axial directions and three diagonals suffice to establish the restriction. Every finite value of <i>χ</i> gives the same real null cone, so these pointwise cone conditions leave its value undetermined.</p>
+          <p>With the inverse complex metric chosen as the kinetic term, agreement with a calibrated particle of nonzero mass fixes the matching mass coefficient. The complex constraint becomes <i>Q</i><sub>C</sub> = <i>Q</i><sub>R</sub> / (1 + <i>iχ</i>). Its real and imaginary parts encode a single real mass shell. At fixed <i>g</i> and mass, the value of <i>χ</i> remains undetermined by this free-particle test as well.</p>
+          <div class="actions text-actions">
+            <a class="text-link" href="https://zenodo.org/records/24003062" target="_blank" rel="noopener noreferrer">Read the light-cone analysis</a>
+          </div>
+        </section>
+
+        <section class="chapter" id="dynamics">
+          <h2>Dynamics and clocks</h2>
+          <p>Comparing measurements at different events requires a transport law. For a fixed clock metric, the spacetime formulation establishes that real, torsion-free transport preserving the cone and one nonzero mass shell is Levi–Civita transport under the stated momentum law. This connects local measurements with the geometry used to compare clocks and momenta along a path.</p>
+          <p>The scalar <i>χ</i> acquires dynamics only after an action is specified. For the curvature actions studied in the papers, the constrained geometric sector reduces to Einstein gravity coupled to a canonical scalar. Spatial and temporal variations of this field carry stress and can contribute to gravitational focusing.</p>
+          <p>The classical analysis establishes closure of the reduced Hamiltonian constraints and preservation of the compatible free-particle mass shell. Positive response sectors admit a common characteristic cone and a local initial-value formulation. A further construction uses reflected curvature densities to place the bulk, defect, and holomorphic formulations within a common classical framework.</p>
+          <p>These results depend on the chosen variational problem and interactions. P1 and P2 leave room for different response theories, even when their free-particle measurements agree.</p>
+          <div class="actions text-actions">
+            <a class="text-link" href="https://zenodo.org/records/24150025" target="_blank" rel="noopener noreferrer">Constraint closure</a>
+            <a class="text-link" href="https://zenodo.org/records/24387968" target="_blank" rel="noopener noreferrer">Complex spacetime and clock transport</a>
+          </div>
+        </section>
+
+        <section class="chapter" id="matter">
+          <h2>Matter and cosmology</h2>
+          <p>The visible-matter programme asks how internal geometry, chiral representations, and mass generation can fit into the same gravitational framework. Within a specified class of representations, anomaly cancellation and mass generation through a single Higgs select the gauge ranks and charge assignments of one Standard Model fermion family.</p>
+          <p>The dark-sector model studies a neutral scalar field on an internal five-sphere. Its vacuum energy and coherent oscillations provide a common setting for dark energy and dark matter. The analysis follows vacuum stability, the response of the Higgs field, cosmological evolution, and the resulting linear matter power spectrum.</p>
+          <p>Comparisons with Lyman-alpha forest measurements examine the viability of particular parameter choices. An ordinary quadratic scalar field reproduces the example’s small-scale power cutoff. The proposed relation between the scalar mass and its self-interaction offers a further way to test the specific dark potential.</p>
+          <div class="actions text-actions">
+            <a class="text-link" href="https://zenodo.org/records/24573581" target="_blank" rel="noopener noreferrer">Gravity, visible matter, and the dark universe</a>
+          </div>
+        </section>
+
+        <section class="chapter" id="charge">
+          <h2>Charge and chirality</h2>
+          <p>The charge programme explores a proposed relation between internal gauge geometry and the low-energy electromagnetic coupling. A geometric boundary condition sets a reference inverse fine-structure constant. Heavy charged particles then shift the charge through vacuum polarization, with the size of the shift depending on their mass spectra in the two vacuum configurations.</p>
+          <p>Two proposed heavy-particle mass laws give the same one-loop threshold and different higher-order corrections. The fine-structure study follows this distinction through charge matching, electroweak embedding, and independent tests of the spectral assumptions. The geometric boundary and heavy spectrum remain physical inputs to these calculations.</p>
+          <p>The latest paper develops the relation between spatial parity, charge thresholds, and chiral response. In a fermion doublet model, mass ratios probe the magnitude of an internal mass vector, while the exchange of S-wave and P-wave pair-production channels probes its orientation. These observables can test the mass construction independently of the electric charge.</p>
+          <p>A separate extension with a common phase symmetry examines chiral response, kinetic normalization, radiative corrections, and anomaly cancellation. Together, the studies identify which matching conditions and measurements would be needed for a fundamental determination of the charge.</p>
+          <div class="actions text-actions">
+            <a class="text-link" href="https://zenodo.org/records/24669692" target="_blank" rel="noopener noreferrer">Fine-structure constant and charge matching</a>
+            <a class="text-link" href="https://zenodo.org/records/24707097" target="_blank" rel="noopener noreferrer">Parity and chiral response</a>
+          </div>
+        </section>
+
         <section class="chapter" id="questions">
           <h2>Open questions</h2>
+          <p>The present results define a developing research programme. Several questions determine how far the framework can reach.</p>
           <dl class="question-list">
-            <div><dt>What could distinguish the theory?</dt><dd>Which predictions, if any, would distinguish CR from established models in an experiment?</dd></div>
-            <div><dt>What determines the dynamics?</dt><dd>What additional conditions are needed to formulate consistent equations of motion?</dd></div>
-            <div><dt>How does it connect to observation?</dt><dd>How could the framework account for observed particle content, and how might an extension to higher energies be tested?</dd></div>
+            <div><dt>What selects the dynamics?</dt><dd>What additional principle fixes the curvature action, response interactions, and physical real slice? Classical consistency permits more than one choice. A fundamental formulation must explain how the relevant one is selected.</dd></div>
+            <div><dt>What survives quantization?</dt><dd>The established constraint analysis is classical and applies on the physical real slice. Quantum constraint closure, radiative stability, and the dynamics of the full complex spacetime require further work.</dd></div>
+            <div><dt>How much of matter can be derived?</dt><dd>The visible-sector construction begins with specified representations and a mass-generation scheme. The origin of these inputs, the number of fermion families, and neutrino masses remain questions for a fuller theory.</dd></div>
+            <div><dt>Which observations could distinguish the framework?</dt><dd>A real theory with the same reduced action can reproduce its real-slice predictions. A stronger empirical test requires additional measurable relations fixed by the complex geometry. Candidate tests involve heavy-particle spectra, chiral response, and dark-sector interactions.</dd></div>
           </dl>
         </section>
         <section class="chapter" id="materials">
           <h2>Research materials</h2>
-          <p>The papers and their version histories are archived on Zenodo. Working documents and introductory guides are available in the CR repository.</p>
+          <p>For an introduction, begin with the light-cone paper, then follow the studies of constraint closure and clock transport. The later papers develop the visible and dark sectors, the fine-structure constant, and parity-dependent response. The Publications page collects all six papers and their individual records.</p>
+          <p>Versioned manuscripts are archived on Zenodo. The CR repository provides working documents and introductory guides, while alphaXiv offers a place for discussion. Questions about assumptions, derivations, and possible counterexamples are welcome. Independent verification and the pursuit of truth guide the programme, including when they require revising Complex Relativity itself.</p>
           <div class="actions text-actions">
-            <a class="text-link" href="publications.html">Publications and records <span class="arrow" aria-hidden="true"></span></a>
-            <a class="text-link" href="https://github.com/Gauss-K/Complex-Relativity" target="_blank" rel="noopener noreferrer">GitHub repository <span class="arrow arrow-out" aria-hidden="true"></span></a>
+            <a class="text-link" href="publications.html">Publications and records</a>
+            <a class="text-link" href="https://github.com/Gauss-K/Complex-Relativity" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+            <a class="text-link" href="https://www.alphaxiv.org/@gauss-k" target="_blank" rel="noopener noreferrer">alphaXiv discussion</a>
           </div>
         </section>
       </div>
