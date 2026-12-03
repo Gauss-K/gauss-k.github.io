@@ -1,9 +1,28 @@
 import { readFile, readdir } from 'node:fs/promises';
 import MarkdownIt from 'markdown-it';
+import footnote from 'markdown-it-footnote';
 import { parse } from 'yaml';
 
 const directory = new URL('./posts/', import.meta.url);
-const markdown = new MarkdownIt({ html: false });
+const markdown = new MarkdownIt({ html: false }).use(footnote);
+const renderFootnoteReference = markdown.renderer.rules.footnote_ref;
+markdown.renderer.rules.footnote_ref = (tokens, index, options, env, renderer) => {
+  const number = tokens[index].meta.id + 1;
+  return renderFootnoteReference(tokens, index, options, env, renderer)
+    .replace('<a ', `<a role="doc-noteref" aria-label="Footnote ${number}" `);
+};
+markdown.renderer.rules.footnote_block_open = () => (
+  '<section class="footnotes" role="doc-endnotes" aria-labelledby="footnotes-title">\n' +
+  '<h2 id="footnotes-title">Notes and references</h2>\n' +
+  '<ol class="footnotes-list">\n'
+);
+markdown.renderer.rules.footnote_anchor = (tokens, index, options, env, renderer) => {
+  const number = tokens[index].meta.id + 1;
+  const occurrence = tokens[index].meta.subId;
+  const id = renderer.rules.footnote_anchor_name(tokens, index, options, env, renderer);
+  const suffix = occurrence > 0 ? `:${occurrence}` : '';
+  return ` <a href="#fnref${id}${suffix}" class="footnote-backref" role="doc-backlink" aria-label="Back to reference ${number}, occurrence ${occurrence + 1}">Back to text</a>`;
+};
 markdown.renderer.rules.link_open = (tokens, index, options, env, renderer) => {
   const token = tokens[index];
   if (/^https?:\/\//i.test(token.attrGet('href') ?? '')) {

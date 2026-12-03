@@ -238,6 +238,16 @@ button, summary { font: inherit; }
 .article-body h3 { margin-top: 1.75rem; font-size: 1.55rem; }
 .article-body pre { overflow-x: auto; font-size: .9rem; }
 .article-body blockquote { border-left: 2px solid var(--brass); margin-inline: 0; padding-left: 1.2rem; }
+.article-body .footnote-ref { font: 500 .72em/0 var(--sans); vertical-align: super; }
+.article-body .footnote-ref a { padding-inline: .12em; text-decoration: none; scroll-margin-top: 1.5rem; }
+.article-body .footnote-ref a:target { outline: 1px solid var(--brass); outline-offset: .2rem; }
+.article-body .footnotes { margin-top: 2rem; padding-top: 1.4rem; border-top: 1px solid var(--line); font-size: 1rem; line-height: 1.65; }
+.article-body .footnotes h2 { margin: 0 0 1rem; font-size: 1.35rem; }
+.article-body .footnotes-list { margin: 0; padding-left: 1.5rem; }
+.article-body .footnote-item { padding-left: .25rem; scroll-margin-top: 1.5rem; }
+.article-body .footnote-item + .footnote-item { margin-top: 1rem; }
+.article-body .footnotes a { overflow-wrap: anywhere; }
+.article-body .footnote-backref { display: inline-block; margin-left: .35rem; font: 500 .875rem/1.5 var(--sans); }
 .article-end { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: .8rem; }
 .writing-paper { background: #f8f5ed; }
 .writing-heading { border-bottom: 0; padding-bottom: clamp(2.1rem,4.2vw,4.2rem); }

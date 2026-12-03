@@ -13,7 +13,7 @@ const pages = [
   {
     file: 'research',
     label: 'Research',
-    title: 'Research — Gauss-K',
+    title: 'Gauss-K | Research',
     description: 'The Complex Relativity research programme, its two postulates, and open questions.',
   },
   {
@@ -97,7 +97,7 @@ for (const post of posts) {
   const page = {
     file: `blog/${post.slug}`,
     section: 'blog',
-    title: `${post.title} — Gauss-K`,
+    title: `Gauss-K | ${post.title}`,
     description: post.summary,
   };
   await writeFile(new URL(file, postDirectory), renderPage(page, blogArticle(post)));
